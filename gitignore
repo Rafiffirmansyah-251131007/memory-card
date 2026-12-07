@@ -1,0 +1,21 @@
+# Informasi sensitif & konfigurasi lokal
+.env
+.env.*
+*.log
+
+# Arsip & cadangan (cegah file zip ikut ter-push)
+*.zip
+*.rar
+*.7z
+*.bak
+
+# Dependensi (jika kelak memakai Composer atau npm)
+/vendor
+/node_modules
+
+# Editor & sistem operasi
+/.idea
+/.vscode
+.DS_Store
+Thumbs.db
+desktop.ini
